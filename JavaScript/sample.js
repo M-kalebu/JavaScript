@@ -653,13 +653,12 @@
 //     name : "kalebu",
 //     age : 23,
 // }
-
-// console.log(user[key])
+//  console.log(user[key])
 // console.log(user[key1])
 
-const name = "kalebu";
-const age = 23;
-const role = "Software developer";
+// const name = "kalebu";
+// const age = 23;
+// const role = "Software developer";
 
 // const employe = {
 //     name : name,
@@ -667,6 +666,8 @@ const role = "Software developer";
 //     role :role,
 // }
 
-const employe = {name,age,role}
+// const employe = {name,age,role}
 
-console.log(employe)
+// console.log(employe)
+
+
