@@ -51,18 +51,75 @@
 
 // console.log(BMI); 
 
-class student{
-    name = "kalebu";
-    age = 23;
+// class student{
+//     name = "kalebu";
+//     age = 23;
 
-    study(){
-        console.log("B.Tech")
+//     study(){
+//         console.log("B.Tech")
+//     }
+// }
+
+// let student1 = new student();
+
+// console.log(student1.name)
+// console.log(student1.age)
+
+// student1.study()
+
+// class student{
+//     constructor(name,age){
+//         this.name = name;
+//         this.age = age;
+//     }
+//     display(){
+//         console.log(`My name is ${this.name}`)
+//         console.log(`My age is ${this.age}`);
+//     }
+// }
+
+// let student1 = new student("kalebu",23)
+
+// console.log(student1.name)
+// console.log(student1.age)
+
+// student1.display();
+
+// class person{
+//     constructor(name,age){
+//         this.name = name;
+//         this.age = age;
+//     }
+//     eat(){
+//         console.log(`${this.name} is eating`)
+//     }
+
+//     sleeping(){
+//         console.log(`${this.name} is sleeping`)
+//     }
+// }
+
+// const person1 = new person("kalebu",23);
+
+// person1.eat();
+// person1.sleeping()
+
+class BankAccount{
+    constructor(name,balance){
+        this.name = name;
+        this.balance = balance;
+    }
+    deposit(amount){
+        this.balance += amount;
+        console.log(`Balance: ${this.balance}`)
+    }
+    withdraw(amount){
+        this.balance -= amount;
+        console.log(`Balance: ${this.balance}`)
     }
 }
 
-let student1 = new student();
+let account1 = new BankAccount("kalebu",12000)
 
-console.log(student1.name)
-console.log(student1.age)
-
-student1.study()
+account1.deposit(Number(prompt("Enter your deposit amount")));
+account1.withdraw(Number(prompt("Enter your withdraw amount")));
