@@ -104,7 +104,69 @@
 // person1.eat();
 // person1.sleeping()
 
-class BankAccount{
+// class BankAccount{
+//     constructor(name,balance){
+//         this.name = name;
+//         this.balance = balance;
+//     }
+//     deposit(amount){
+//         this.balance += amount;
+//         console.log(`Balance: ${this.balance}`)
+//     }
+//     withdraw(amount){
+//         this.balance -= amount;
+//         console.log(`Balance: ${this.balance}`)
+//     }
+// }
+
+// let account1 = new BankAccount("kalebu",12000)
+
+// account1.deposit(Number(prompt("Enter your deposit amount")));
+// account1.withdraw(Number(prompt("Enter your withdraw amount")));
+
+// class Animal{
+//     eat(){
+//         console.log("Animal is eating")
+//     }
+
+// }
+
+// class dog extends Animal{
+//     bark(){
+//         console.log("Dog is barking")
+//     }
+// }
+
+// let dog1 = new dog();
+
+// dog1.eat()
+// dog1.bark()
+
+// let name = "kalebu";
+// let age = 23;
+// let address = "CTRI,Rajahmundry"
+
+// console.log(name);
+// console.log(age)
+// console.log(address)
+
+// const student1 = {
+//     name : "kalebu",
+//     age : 23,
+//     address: "CTRI, Rajahmundry.",
+// };
+
+// console.log(student1)
+// delete student1.age
+// console.log(student1)
+// student1.phoneNumber = 7771118886;
+// console.log(student1)
+// console.log(`${student1.name} is from ${student1.address}`)
+// student1.address = "Gudivada,Vijayawada";
+
+// console.log(student1)
+
+class bankAccount{
     constructor(name,balance){
         this.name = name;
         this.balance = balance;
@@ -119,7 +181,7 @@ class BankAccount{
     }
 }
 
-let account1 = new BankAccount("kalebu",12000)
+const Employe1 = new bankAccount("kalebu",5000);
 
-account1.deposit(Number(prompt("Enter your deposit amount")));
-account1.withdraw(Number(prompt("Enter your withdraw amount")));
+(Employe1.deposit(Number(prompt("Enter your deposit amount"))))
+(Employe1.withdraw(Number(prompt("Enter your withdrawl amount"))))
